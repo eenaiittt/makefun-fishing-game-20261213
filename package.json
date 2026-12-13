@@ -1,0 +1,6 @@
+{
+  "name": "the-lantern-pier",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node serve.ts", "test": "node tests/engine.test.mjs" }
+}
